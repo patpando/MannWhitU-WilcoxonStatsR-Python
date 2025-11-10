@@ -570,14 +570,8 @@ print(list(all_strain_data.keys()))  # See available keys
 
 - [R Documentation](https://www.r-project.org/other-docs.html)
 - [Python SciPy Stats](https://docs.scipy.org/doc/scipy/reference/stats.html)
-- [FIJIDTAcc Documentation](https://github.com/yourusername/fijidtacc)
 - [Statistical Consulting Resources](https://www.example.com)
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
@@ -585,11 +579,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
----
 
-## 📧 Contact
-
-For questions or support, please open an issue or contact [your-email@example.com](mailto:your-email@example.com)
 
 ---
 
