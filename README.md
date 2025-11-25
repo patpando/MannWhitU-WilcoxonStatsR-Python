@@ -81,7 +81,7 @@ Create an Excel workbook with your strain data organized in one of two ways:
 #### Option A: Single sheet with multiple columns
 
 ```
-| SB210  | N2KO   | Twi7   | Twi8   |
+| SB210  | N2KO   | 1      |    2   |
 |--------|--------|--------|--------|
 | 4.968  | 5.856  | 3.458  | 6.653  |
 | 3.458  | 3.947  | 5.52   | 4.299  |
@@ -92,7 +92,7 @@ Create an Excel workbook with your strain data organized in one of two ways:
 
 - Sheet1: SB210 data in column A
 - Sheet2: N2KO data in column A
-- Sheet3: Twi7 data in column A
+- Sheet3: 1    data in column A
 
 > ⚠️ **Important:** Only include "Good" quality EBs (Quality = "G") in your analysis.
 
@@ -144,7 +144,7 @@ strain_metadata <- tribble(
   ~strain_name, ~sheet_name, ~cell_range,
   "SB210",    "Sheet1",    "A2:A150",
   "N2KO",     "Sheet1",    "B2:B145",
-  "Twi7",     "Sheet1",    "C2:C132"
+  "1",     "Sheet1",    "C2:C132"
 )
 ```
 
@@ -160,7 +160,7 @@ strain_metadata <- tribble(
 
   comparison_strain  statistic  p.value  conclusion                      
 1 N2KO                  12345    0.023   Statistically Significant      
-2 Twi7                   8901    0.456   NOT Statistically Significant  
+2 1                   8901    0.456   NOT Statistically Significant  
 ```
 
 ---
@@ -184,8 +184,8 @@ alpha = 0.05
 all_strain_data = {
     'SB210': [4.968, 3.458, 5.52, 3.603, 2.499, 3.806, 5.637, 7.206, 7.816, 2.935],
     'N2KO': [5.856, 3.947, 6.653, 4.299, 3.198, 3.935, 5.517, 10.377, 8.796],
-    'Twi7': [3.5, 4.2, 5.1, 6.3, 4.8, 5.5, 6.1],
-    'Twi8': [4.1, 5.3, 6.2, 5.8, 4.9, 6.7, 5.4, 6.0],
+    '1': [3.5, 4.2, 5.1, 6.3, 4.8, 5.5, 6.1],
+    '2': [4.1, 5.3, 6.2, 5.8, 4.9, 6.7, 5.4, 6.0],
 }
 
 # === 3. ANALYSIS ===
