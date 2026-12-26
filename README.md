@@ -235,7 +235,8 @@ for strain_name in all_strain_data.keys():
         plot_labels.append(strain_name)
 
 fig, ax = plt.subplots(figsize=(10, 6))
-bp = ax.boxplot(plot_data, labels=plot_labels, patch_artist=True)
+bp = ax.boxplot(plot_data, patch_artist=True)
+ax.set_xticklabels(plot_labels)
 
 bp['boxes'][0].set_facecolor('#00BFC4')
 for i in range(1, len(bp['boxes'])):
